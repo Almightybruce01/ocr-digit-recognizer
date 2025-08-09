@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>OCR Demo</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+    .row { margin: 10px 0; }
+    #canvas { border:1px solid #000; display:block; }
+    button { margin-right: 8px; }
+  </style>
+  <script src="ocr.js" defer></script>
+</head>
+<body>
+  <h1>Draw a Digit (0–9)</h1>
+
+  <canvas id="canvas" width="200" height="200"></canvas>
+
+  <div class="row">
+    <label>
+      Digit:
+      <input id="digit" type="text" maxlength="1" placeholder="0–9" />
+    </label>
+  </div>
+
+  <div class="row">
+    <button id="btn-train">Train</button>
+    <button id="btn-test">Test</button>
+    <button id="btn-reset">Reset</button>
+  </div>
+
+  <div id="status" class="row"></div>
+</body>
+</html>
